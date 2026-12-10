@@ -1,0 +1,103 @@
+{
+  "entities": {
+    "UserProgress": {
+      "title": "UserProgress",
+      "description": "Cloud-synced Hollowflame player inventory, records, and daily streak progression.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the player."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 48,
+          "description": "Public adventurer display name."
+        },
+        "coins": {
+          "type": "number",
+          "description": "Accumulated gold coins."
+        },
+        "bestScore": {
+          "type": "number",
+          "description": "Highest expedition score achieved."
+        },
+        "totalKills": {
+          "type": "number",
+          "description": "Lifetime monsters defeated across all runs."
+        },
+        "pvpWins": {
+          "type": "number",
+          "description": "Total PvP arena duel victories."
+        },
+        "dailyStreak": {
+          "type": "number",
+          "description": "Consecutive daily login reward streak count."
+        },
+        "lastDailyClaim": {
+          "type": "string",
+          "maxLength": 16,
+          "pattern": "^(|[0-9]{4}-[0-9]{2}-[0-9]{2})$",
+          "description": "ISO date YYYY-MM-DD of the most recent daily chest claim."
+        },
+        "equippedWeapon": {
+          "type": "string",
+          "maxLength": 32,
+          "pattern": "^[a-z0-9_]+$",
+          "description": "Currently equipped weapon identifier."
+        },
+        "equippedOutfit": {
+          "type": "string",
+          "maxLength": 32,
+          "pattern": "^[a-z0-9_]+$",
+          "description": "Currently equipped outfit identifier."
+        },
+        "ownedWeapons": {
+          "type": "array",
+          "description": "Owned weapon IDs (bounded list, max 16)."
+        },
+        "ownedOutfits": {
+          "type": "array",
+          "description": "Owned outfit IDs (bounded list, max 16)."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when cloud profile was first created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of the latest profile sync."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "coins",
+        "bestScore",
+        "totalKills",
+        "pvpWins",
+        "dailyStreak",
+        "lastDailyClaim",
+        "equippedWeapon",
+        "equippedOutfit",
+        "ownedWeapons",
+        "ownedOutfits",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": {
+        "$ref": "#/entities/UserProgress"
+      },
+      "description": "Owner-only cloud progress document synced via Google Sign-In."
+    }
+  }
+}

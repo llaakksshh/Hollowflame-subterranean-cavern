@@ -1,0 +1,6 @@
+{
+  "name": "Hollowflame: Subterranean Cavern",
+  "description": "A top-down subterranean dungeon crawler with procedural caverns, lantern fog-of-war lighting, glowing crystals, health potions, charging bats, and rock golems.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

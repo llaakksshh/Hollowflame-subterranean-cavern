@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#2a1d11" />
+      <stop offset="55%" stop-color="#110e16" />
+      <stop offset="100%" stop-color="#050509" />
+    </radialGradient>
+    <radialGradient id="lanternAura" cx="50%" cy="52%" r="45%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.72" />
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metalFrame" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e7cfa6" />
+      <stop offset="55%" stop-color="#b59463" />
+      <stop offset="100%" stop-color="#6e5739" />
+    </linearGradient>
+    <linearGradient id="crystalBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" />
+      <stop offset="55%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed dark subterranean background -->
+  <rect width="512" height="512" fill="url(#bgGlow)" />
+
+  <!-- Subtle cavern stone ring -->
+  <circle cx="256" cy="256" r="204" fill="none" stroke="#c4a676" stroke-opacity="0.14" stroke-width="4" />
+  <circle cx="256" cy="256" r="186" fill="url(#lanternAura)" />
+
+  <!-- Glowing subterranean crystal accents -->
+  <g>
+    <polygon points="374,154 398,194 374,230 352,194" fill="url(#crystalBlue)" stroke="#e0f2fe" stroke-width="4" stroke-linejoin="round" />
+    <polygon points="374,166 388,194 374,218 362,194" fill="#e0f2fe" fill-opacity="0.45" />
+    <polygon points="136,184 154,216 136,244 118,216" fill="url(#crystalBlue)" stroke="#bae6fd" stroke-width="3.5" stroke-linejoin="round" />
+    <polygon points="136,194 146,216 136,234 127,216" fill="#e0f2fe" fill-opacity="0.4" />
+  </g>
+
+  <!-- Hollowflame Lantern Emblem -->
+  <g transform="translate(256, 258)">
+    <!-- Handle ring -->
+    <circle cx="0" cy="-126" r="24" fill="none" stroke="url(#metalFrame)" stroke-width="10" />
+    <!-- Top cap -->
+    <path d="M-54 -84 L0 -114 L54 -84 Z" fill="#1b1822" stroke="url(#metalFrame)" stroke-width="9" stroke-linejoin="round" />
+    <!-- Lantern body -->
+    <path d="M-68 -84 L68 -84 L52 96 L-52 96 Z" fill="#17141f" stroke="url(#metalFrame)" stroke-width="10" stroke-linejoin="round" />
+    <!-- Warm glass window -->
+    <path d="M-46 -64 L46 -64 L36 74 L-36 74 Z" fill="#f59e0b" fill-opacity="0.24" stroke="#fbbf24" stroke-width="5" stroke-linejoin="round" />
+    <!-- Inner flame -->
+    <path d="M0 -42 C30 -10 34 38 0 60 C-34 38 -30 -10 0 -42 Z" fill="#f59e0b" />
+    <path d="M0 -22 C18 2 20 34 0 50 C-20 34 -18 2 0 -22 Z" fill="#fde047" />
+    <circle cx="0" cy="24" r="10" fill="#ffffff" />
+    <!-- Base pedestal -->
+    <rect x="-64" y="96" width="128" height="24" rx="8" fill="#1b1822" stroke="url(#metalFrame)" stroke-width="8" />
+  </g>
+</svg>

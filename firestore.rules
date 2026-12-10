@@ -1,0 +1,145 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerifiedUser() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isOwner(userId) {
+      return isVerifiedUser() && request.auth.uid == userId;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidBoundedStringList(arr, maxLen) {
+      return arr is list
+        && arr.size() >= 1
+        && arr.size() <= maxLen
+        && arr[0] is string
+        && arr[0].size() >= 1
+        && arr[0].size() <= 32;
+    }
+
+    function isValidNonNegInt(val, maxVal) {
+      return val is int && val >= 0 && val <= maxVal;
+    }
+
+    function isValidUserProgress(data, userId) {
+      return data.keys().hasAll([
+          'uid',
+          'displayName',
+          'coins',
+          'bestScore',
+          'totalKills',
+          'pvpWins',
+          'dailyStreak',
+          'lastDailyClaim',
+          'equippedWeapon',
+          'equippedOutfit',
+          'ownedWeapons',
+          'ownedOutfits',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'uid',
+          'displayName',
+          'coins',
+          'bestScore',
+          'totalKills',
+          'pvpWins',
+          'dailyStreak',
+          'lastDailyClaim',
+          'equippedWeapon',
+          'equippedOutfit',
+          'ownedWeapons',
+          'ownedOutfits',
+          'createdAt',
+          'updatedAt'
+        ])
+        && data.uid is string
+        && data.uid == userId
+        && data.uid == request.auth.uid
+        && isValidId(data.uid)
+        && data.displayName is string
+        && data.displayName.size() >= 1
+        && data.displayName.size() <= 48
+        && isValidNonNegInt(data.coins, 100000000)
+        && isValidNonNegInt(data.bestScore, 100000000)
+        && isValidNonNegInt(data.totalKills, 100000000)
+        && isValidNonNegInt(data.pvpWins, 10000000)
+        && isValidNonNegInt(data.dailyStreak, 3650)
+        && data.lastDailyClaim is string
+        && data.lastDailyClaim.size() <= 16
+        && data.lastDailyClaim.matches('^(|[0-9]{4}-[0-9]{2}-[0-9]{2})$')
+        && data.equippedWeapon is string
+        && data.equippedWeapon.size() >= 1
+        && data.equippedWeapon.size() <= 32
+        && data.equippedWeapon.matches('^[a-z0-9_]+$')
+        && data.equippedOutfit is string
+        && data.equippedOutfit.size() >= 1
+        && data.equippedOutfit.size() <= 32
+        && data.equippedOutfit.matches('^[a-z0-9_]+$')
+        && isValidBoundedStringList(data.ownedWeapons, 16)
+        && isValidBoundedStringList(data.ownedOutfits, 16)
+        && data.createdAt is timestamp
+        && data.updatedAt is timestamp;
+    }
+
+    match /users/{userId} {
+      allow get: if isValidId(userId) && isOwner(userId);
+      allow list: if false;
+
+      allow create: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProgress(incoming(), userId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+
+      allow update: if isValidId(userId)
+        && isOwner(userId)
+        && isValidUserProgress(incoming(), userId)
+        && incoming().uid == existing().uid
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && (
+          incoming().diff(existing()).affectedKeys().hasOnly([
+            'displayName',
+            'coins',
+            'bestScore',
+            'totalKills',
+            'pvpWins',
+            'dailyStreak',
+            'lastDailyClaim',
+            'equippedWeapon',
+            'equippedOutfit',
+            'ownedWeapons',
+            'ownedOutfits',
+            'updatedAt'
+          ])
+        );
+
+      allow delete: if false;
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "users": [
+    {
+      "uniqueId": "HF-UZ8V-668Y",
+      "username": "ShadowBlade",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [
+        "HF-9XQC-7EBW"
+      ],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796820319293
+    },
+    {
+      "uniqueId": "HF-9XQC-7EBW",
+      "username": "FrostScout",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [
+        "HF-UZ8V-668Y"
+      ],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796820302309
+    },
+    {
+      "uniqueId": "HF-76A4-XNQJ",
+      "username": "Chotti_Bachhi",
+      "weaponId": "frost_reaver",
+      "outfitId": "dragon_warden",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894996975
+    },
+    {
+      "uniqueId": "HF-MP2A-GZFF",
+      "username": "Explorer_GZFF",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796820799827
+    },
+    {
+      "uniqueId": "HF-L4RV-EJCA",
+      "username": "Explorer_EJCA",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796822982988
+    },
+    {
+      "uniqueId": "HF-U2JU-WSQ6",
+      "username": "Explorer_WSQ6",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796822986594
+    },
+    {
+      "uniqueId": "HF-J2HB-CCJL",
+      "username": "Explorer_CCJL",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796822989499
+    },
+    {
+      "uniqueId": "HF-6VXS-VZ8D",
+      "username": "Explorer_VZ8D",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796823078851
+    },
+    {
+      "uniqueId": "HF-S66B-6YHQ",
+      "username": "Explorer_6YHQ",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796823079626
+    },
+    {
+      "uniqueId": "HF-73M3-G9H2",
+      "username": "Explorer_G9H2",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796823074587
+    },
+    {
+      "uniqueId": "HF-E2GL-M4FZ",
+      "username": "Explorer_M4FZ",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796893986184
+    },
+    {
+      "uniqueId": "HF-2RNQ-T2AZ",
+      "username": "Explorer_T2AZ",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894122851
+    },
+    {
+      "uniqueId": "HF-E6E8-MXVC",
+      "username": "Explorer_MXVC",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894228203
+    },
+    {
+      "uniqueId": "HF-N24Y-JPQH",
+      "username": "Explorer_JPQH",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894272279
+    },
+    {
+      "uniqueId": "HF-ZEEK-D445",
+      "username": "Explorer_D445",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894319569
+    },
+    {
+      "uniqueId": "HF-2CEG-2X7A",
+      "username": "Explorer_2X7A",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894348442
+    },
+    {
+      "uniqueId": "HF-6MR6-F4HL",
+      "username": "Explorer_F4HL",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894373617
+    },
+    {
+      "uniqueId": "HF-LMHH-4HRE",
+      "username": "Explorer_4HRE",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894401853
+    },
+    {
+      "uniqueId": "HF-X7RP-TZ8H",
+      "username": "Explorer_TZ8H",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894429410
+    },
+    {
+      "uniqueId": "HF-KY3R-69AC",
+      "username": "Explorer_69AC",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894481245
+    },
+    {
+      "uniqueId": "HF-954F-CY9W",
+      "username": "Explorer_CY9W",
+      "weaponId": "pulse_pistol",
+      "outfitId": "cyber_recon",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894631623
+    },
+    {
+      "uniqueId": "HF-G6ZU-GLDX",
+      "username": "Explorer_GLDX",
+      "weaponId": "pick_sword",
+      "outfitId": "miners_cloak",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796894755466
+    },
+    {
+      "uniqueId": "HF-UB4X-REBC",
+      "username": "Explorer_REBC",
+      "weaponId": "pulse_pistol",
+      "outfitId": "cyber_recon",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796895021167
+    },
+    {
+      "uniqueId": "HF-VNYD-38PG",
+      "username": "Explorer_38PG",
+      "weaponId": "pulse_pistol",
+      "outfitId": "cyber_recon",
+      "friendIds": [],
+      "incomingFriendRequests": [],
+      "updatedAt": 1796895104381
+    }
+  ]
+}
